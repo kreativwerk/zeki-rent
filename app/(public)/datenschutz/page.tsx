@@ -7,11 +7,11 @@ export default function PrivacyPage() {
 
       <h2>1. Verantwortlicher</h2>
       <p>
-        Zeki Rent
+        Zeki Rent GmbH
         <br />
-        [Straße und Hausnummer]
+        Str. der Jugend 18
         <br />
-        [PLZ und Ort]
+        14974 Ludwigsfelde
         <br />
         E-Mail: info@zeki-rent.com · Telefon: 0163 9574116
       </p>
