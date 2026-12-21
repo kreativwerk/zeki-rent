@@ -1,3 +1,4 @@
+import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
 import ZekiLogo from "@/components/Logo";
 import PageViewTracker from "@/components/PageViewTracker";
@@ -44,17 +45,17 @@ export default function PublicLayout({
           </div>
           <div>
             <h3>Rechtliches</h3>
-            {/* Sehen aus wie Links, fuehren aber noch nirgendwohin:
-                die Seiten kommen mit der Gruendung */}
+            {/* Datenschutz sieht aus wie ein Link, fuehrt aber noch
+                nirgendwohin: die Seite wird erst rechtlich geprueft */}
             <p>
-              <a className="link-pending">Impressum</a>
+              <Link href="/impressum">Impressum</Link>
               <br />
               <a className="link-pending">Datenschutz</a>
             </p>
           </div>
         </div>
         <p className="site-footer-note">
-          © {new Date().getFullYear()} Zeki Rent
+          © {new Date().getFullYear()} Zeki Rent GmbH
         </p>
       </footer>
     </>

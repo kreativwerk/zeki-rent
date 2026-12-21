@@ -5,27 +5,23 @@ export default function ImprintPage() {
     <div className="page-narrow legal-page">
       <h1>Impressum</h1>
       <p>
-        <strong>Zeki Rent</strong>
+        <strong>Zeki Rent GmbH</strong>
         <br />
-        [Straße und Hausnummer]
+        Str. der Jugend 18
         <br />
-        [PLZ und Ort]
+        14974 Ludwigsfelde
       </p>
       <p>
         Vertreten durch: Koray Zeki
         <br />
-        Telefon: 0163 9574116
+        Telefon: <a href="tel:+491639574116">0163 9574116</a>
         <br />
-        E-Mail: info@zeki-rent.com
+        E-Mail: <a href="mailto:info@zeki-rent.com">info@zeki-rent.com</a>
       </p>
       <p>
-        Handelsregister: [Amtsgericht, HRB-Nummer]
+        Registergericht: Amtsgericht Potsdam
         <br />
-        Umsatzsteuer-ID: [USt-IdNr.]
-      </p>
-      <p className="fine-print">
-        Hinweis: Die Angaben in eckigen Klammern müssen vor dem Go-live
-        ergänzt werden.
+        Registernummer: HRB 43012
       </p>
     </div>
   );
