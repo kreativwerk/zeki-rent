@@ -19,10 +19,34 @@ const HERO_IMG =
   "https://d8j0ntlcm91z4.cloudfront.net/user_3EApQM9b8e9WVJaVhjLHajMjyj2/hf_20260808_202348_50c51be0-1e29-4bef-9113-56c3c98e6d50_min.webp";
 
 const CATEGORIES = [
-  { href: "#fahrzeuge", label: "Transporter mieten", icon: "van" },
-  { href: "#pkw", label: "Pkw mieten", icon: "car" },
-  { href: "#abo", label: "Auto-Abo", icon: "abo" },
-  { href: "#kaufen", label: "Kaufen & verkaufen", icon: "tag" },
+  {
+    href: "#fahrzeuge",
+    label: "Transporter mieten",
+    text: "Kastenwagen und Hochdach ab einem Monat, Vollkasko inklusive.",
+    cta: "Transporter ansehen",
+    icon: "van",
+  },
+  {
+    href: "#pkw",
+    label: "Pkw mieten",
+    text: "Zweitwagen oder Firmenauto auf Zeit, ohne Leasingvertrag.",
+    cta: "Pkw ansehen",
+    icon: "car",
+  },
+  {
+    href: "#abo",
+    label: "Auto-Abo",
+    text: "Ein Preis für Fahrzeug, Versicherung, Wartung, Steuer und Reifen.",
+    cta: "Abo entdecken",
+    icon: "abo",
+  },
+  {
+    href: "#kaufen",
+    label: "Kaufen & verkaufen",
+    text: "Gebraucht- und Neuwagen kaufen, Ihr Fahrzeug in Zahlung geben.",
+    cta: "Angebote ansehen",
+    icon: "tag",
+  },
 ] as const;
 
 /** Alles ausser der Kategorie "PKW / Kleinwagen" zaehlt als Nutzfahrzeug */
@@ -177,8 +201,17 @@ export default async function Home() {
           {CATEGORIES.map((c) => (
             <li key={c.href}>
               <Link href={c.href}>
-                <CategoryIcon name={c.icon} />
-                <span>{c.label}</span>
+                <span className="category-icon">
+                  <CategoryIcon name={c.icon} />
+                </span>
+                <strong>{c.label}</strong>
+                <span className="category-text">{c.text}</span>
+                <span className="category-cta">
+                  {c.cta}
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden>
+                    <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
+                  </svg>
+                </span>
               </Link>
             </li>
           ))}

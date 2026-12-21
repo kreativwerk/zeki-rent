@@ -4,19 +4,17 @@ import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 
 /**
- * Cookiefreie Reichweitenmessung. Es wird keine IP-Adresse und kein
- * Cookie gespeichert, nur eine Zufalls-ID im sessionStorage, die beim
- * Schliessen des Tabs verfaellt. Damit ist keine Einwilligung noetig.
+ * Cookiefreie Reichweitenmessung. Es wird keine IP-Adresse gespeichert und
+ * nichts auf dem Geraet abgelegt: Die Zufalls-ID lebt nur im Arbeitsspeicher
+ * und verfaellt beim Neuladen oder Schliessen der Seite. Damit greift
+ * Paragraf 25 TDDDG nicht und es ist keine Einwilligung noetig.
  */
+let memoryId: string | null = null;
+
 function sessionId(): string | null {
   try {
-    const key = "zr_sid";
-    let id = sessionStorage.getItem(key);
-    if (!id) {
-      id = crypto.randomUUID();
-      sessionStorage.setItem(key, id);
-    }
-    return id;
+    if (!memoryId) memoryId = crypto.randomUUID();
+    return memoryId;
   } catch {
     return null;
   }

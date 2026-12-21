@@ -467,7 +467,11 @@ export function RegisterForm({ next }: { next: string }) {
           Ich willige ein, dass meine Angaben zur Abwicklung meiner
           Mietanfragen gespeichert und verarbeitet werden. Die Einwilligung
           kann ich jederzeit widerrufen, eine E-Mail an info@zeki-rent.com
-          genügt.
+          genügt. Näheres steht in der{" "}
+          <a href="/datenschutz" target="_blank" rel="noopener">
+            Datenschutzerklärung
+          </a>
+          .
         </span>
       </label>
       <HoneyPot value={honeypot} onChange={setHoneypot} />
