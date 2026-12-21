@@ -8,16 +8,6 @@ export default function PublicLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <>
-      <div className="launch-note">
-        <p className="launch-note-inner">
-          <span className="launch-note-badge">Im Aufbau</span>
-          <span>
-            Diese Website befindet sich noch in Konstruktion. Offizieller Start
-            am <strong>1. November 2026</strong> – Registrierung und Anfragen
-            sind schon jetzt möglich.
-          </span>
-        </p>
-      </div>
       <SiteHeader />
       <PageViewTracker />
       <main>{children}</main>
@@ -45,12 +35,10 @@ export default function PublicLayout({
           </div>
           <div>
             <h3>Rechtliches</h3>
-            {/* Datenschutz sieht aus wie ein Link, fuehrt aber noch
-                nirgendwohin: die Seite wird erst rechtlich geprueft */}
             <p>
               <Link href="/impressum">Impressum</Link>
               <br />
-              <a className="link-pending">Datenschutz</a>
+              <Link href="/datenschutz">Datenschutz</Link>
             </p>
           </div>
         </div>
